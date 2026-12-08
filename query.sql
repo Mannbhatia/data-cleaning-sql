@@ -1,3 +1,12 @@
+/* If you don't wan't to write update and delete 
+command to you table you can use this techinque 
+it simply just extract the clean data 
+from your unclean table and 
+then you put that to another table  
+
+These steps are done perticulaly for this data 
+for your data steps may differ */
+
 with cte as 
 (
 select *,
